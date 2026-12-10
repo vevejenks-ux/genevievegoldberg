@@ -57,3 +57,24 @@ body { font-family: "DM Sans", Arial, sans-serif; }
   .contact-portrait { width: min(65%, 235px); }
   .project-header { flex-wrap: wrap; }
 }
+
+.contact-grid .cta-row .btn {
+  border-radius: 0;
+  padding-inline: 1.15rem;
+}
+.contact-grid .cta-row .btn-secondary {
+  background: #faf6eb;
+  border-color: #5d593c;
+}
+.contact-grid .cta-row a:hover { text-decoration: underline; }
+.contact-footer .contact-footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding-block: 1.5rem;
+}
+.contact-footer p { margin: 0; }
+.contact-footer strong { font: 500 1.45rem/1.25 "Fraunces", Georgia, serif; }
+.contact-footer a { text-underline-offset: .25em; }
