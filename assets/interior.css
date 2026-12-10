@@ -106,8 +106,7 @@ body { font-family: "DM Sans", Arial, sans-serif; }
 .recruiter-links { max-width: 39rem; margin-inline: auto; }
 .recruiter-links a {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  column-gap: 1rem;
+  text-align: center;
   padding: 1rem .4rem;
   border-bottom: 1px solid #878557;
   text-decoration: none;
@@ -115,4 +114,4 @@ body { font-family: "DM Sans", Arial, sans-serif; }
 .recruiter-links a:first-child { border-top: 1px solid #878557; }
 .recruiter-links a:hover { background: #f0dfd3; }
 .recruiter-links strong { font: 500 clamp(1.2rem, 3vw, 1.6rem)/1.2 "Fraunces", Georgia, serif; }
-.recruiter-links small { grid-column: 1; margin-top: .3rem; color: #514d3a; }
+.recruiter-links small { margin-top: .3rem; color: #514d3a; }
