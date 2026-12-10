@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&display=swap");
+
+body { font-family: "DM Sans", Arial, sans-serif; }
+.brand, h1, h2, h3 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 500;
+}
+.page-intro, body[data-page="contact"] .hero {
+  background: #d29e9e;
+  padding-block: clamp(3rem, 7vw, 6rem);
+}
+.page-intro h1, .contact-grid h1 {
+  font-size: clamp(3.5rem, 8vw, 7rem);
+  letter-spacing: -.06em;
+  line-height: 1;
+}
+.page-intro p, .contact-grid .hero-sub { max-width: 62ch; color: #29291d; }
+.controls {
+  padding: 1rem;
+  background: #faf6eb;
+  border: 1px solid #878557;
+  border-radius: 0;
+  margin-top: 2rem;
+}
+#projects-grid { grid-template-columns: minmax(0, 1fr); }
+#projects-grid .project-card {
+  background: #faf6eb;
+  border-radius: 0;
+  border: 0;
+  border-top: 2px solid #878557;
+  box-shadow: none;
+  padding: clamp(1rem, 3vw, 2rem);
+  scroll-margin-top: 6rem;
+}
+.project-header h3 { font-size: clamp(1.55rem, 3.2vw, 2.4rem); }
+.project-summary, .project-accordion p { max-width: 72ch; }
+.project-accordion h4 { font-family: "DM Sans", Arial, sans-serif; }
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 6vw, 5rem);
+  align-items: center;
+}
+.contact-portrait {
+  justify-self: center;
+  width: min(100%, 280px);
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 27%;
+  border-radius: 50% 50% 0 0 / 38% 38% 0 0;
+  border: 5px solid #faf6eb;
+}
+.site-footer { background: #5d593c; color: #faf6eb; border-top: 6px solid #beb06c; }
+.site-footer a { color: inherit; }
+@media (max-width: 650px) {
+  .contact-grid { grid-template-columns: minmax(0, 1fr); }
+  .contact-portrait { width: min(65%, 235px); }
+  .project-header { flex-wrap: wrap; }
+}
