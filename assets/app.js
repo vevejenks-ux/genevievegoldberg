@@ -247,6 +247,7 @@
     const haystack = [
       project.title,
       project.summary,
+      project.date,
       ...(project.tools || []),
       ...(project.tags || []),
     ]
@@ -275,39 +276,6 @@
       .replace(/>/g, "&gt;")
       .replace(/\"/g, "&quot;")
       .replace(/'/g, "&#039;");
-  }
-
-  function getProjectDateScore(project) {
-    const raw = String(project?.date || "").trim();
-    if (!raw) return Number.NEGATIVE_INFINITY;
-
-    const normalized = raw.toLowerCase();
-    if (normalized === "present") return Number.POSITIVE_INFINITY;
-
-    const rangeMatch = raw.match(/^(\d{4})\s*-\s*(\d{4})$/);
-    if (rangeMatch) {
-      const endYear = Number.parseInt(rangeMatch[2], 10);
-      if (Number.isFinite(endYear)) return Date.UTC(endYear, 11, 31);
-    }
-
-    const yearMatch = raw.match(/^(\d{4})$/);
-    if (yearMatch) {
-      const year = Number.parseInt(yearMatch[1], 10);
-      if (Number.isFinite(year)) return Date.UTC(year, 11, 31);
-    }
-
-    const parsed = Date.parse(`1 ${raw}`);
-    if (!Number.isNaN(parsed)) return parsed;
-
-    return Number.NEGATIVE_INFINITY;
-  }
-
-  function sortProjectsByDateDesc(projects) {
-    return [...projects].sort((a, b) => {
-      const diff = getProjectDateScore(b) - getProjectDateScore(a);
-      if (diff !== 0) return diff;
-      return String(a.title || "").localeCompare(String(b.title || ""));
-    });
   }
 
   function renderProjects() {
@@ -403,20 +371,20 @@
                 <h3>${escapeHtml(project.title)}</h3>
                 <p class="project-summary">${escapeHtml(project.summary)}</p>
               </div>
-              <button class="btn btn-link project-toggle" data-project-id="${escapeHtml(project.id)}" aria-expanded="false" aria-controls="panel-${escapeHtml(project.id)}">Open</button>
+              <button class="btn btn-link project-toggle" data-project-id="${escapeHtml(project.id)}" aria-expanded="false" aria-label="Details for ${escapeHtml(project.title)}" aria-controls="panel-${escapeHtml(project.id)}">Details</button>
             </div>
 
             <div class="tag-list">${createBadgeList(project.tags)}</div>
             <div class="tool-list">${createBadgeList(project.tools)}</div>
 
             <section class="project-accordion" id="panel-${escapeHtml(project.id)}" hidden>
-              <h4>Problem</h4>
+              <h4>The brief</h4>
               <p>${escapeHtml(project.problem)}</p>
 
-              <h4>What I Built</h4>
+              <h4>My work</h4>
               <p>${escapeHtml(project.built)}</p>
 
-              <h4>Metrics / Impact</h4>
+              <h4>What came out of it</h4>
               <ul>${impacts}</ul>
 
               ${screenshotBlock}
@@ -481,7 +449,7 @@
     if (!button || !panel) return;
 
     button.setAttribute("aria-expanded", String(open));
-    button.textContent = open ? "Close" : "Open";
+    button.textContent = open ? "Close" : "Details";
     panel.hidden = !open;
     syncProjectMediaPlayback();
 
@@ -580,7 +548,7 @@
   async function initCaseStudiesPage() {
     try {
       const data = await loadProjectsData();
-      state.projects = sortProjectsByDateDesc(Array.isArray(data.projects) ? data.projects : []);
+      state.projects = Array.isArray(data.projects) ? data.projects : [];
       state.prompts = Array.isArray(data.promptLibrary) ? data.promptLibrary : [];
       bindCaseStudiesEvents();
       renderProjects();

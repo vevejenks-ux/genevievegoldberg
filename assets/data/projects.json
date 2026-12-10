@@ -1,59 +1,90 @@
 {
   "projects": [
     {
-      "id": "microsoft-company-analysis",
-      "date": "December 2025",
-      "title": "Microsoft Company Analysis",
-      "summary": "Developed a strategic and financial case study of Microsoft, evaluating competitive position, growth drivers, and key risks tied to AI, cloud, and enterprise software.",
-      "tags": ["Strategy", "Analytics", "Research"],
-      "tools": ["Financial statement analysis", "Industry benchmarking", "SWOT framework", "Competitive analysis"],
-      "problem": "The assignment required a clear, evidence-based view of Microsoft's business performance and strategic outlook in a rapidly changing technology market.",
-      "built": "I structured a full company analysis covering business model, market positioning, financial trends, and strategic recommendations. The output translates complex data into concise findings and decision-ready takeaways.",
-      "impact": [
-        "Delivered a complete, presentation-ready case study with clear narrative flow",
-        "Synthesized market and financial signals into actionable strategic insights",
-        "Created a reusable analysis structure for future public-company case studies"
+      "id": "baptist-health-email",
+      "title": "Writing the next email from the last campaign’s results",
+      "date": "Baptist Health South Florida · October 2026–present",
+      "summary": "I build hiring-event and open-role campaigns in Phenom, from audience selection through follow-up and performance review.",
+      "tags": [
+        "Email",
+        "Automation",
+        "Analytics"
       ],
-      "screenshot": "",
-      "loomUrl": "./assets/docs/microsoft-company-analysis-dec-2025.pdf",
-      "ctaLabel": "Open Case Study PDF"
+      "tools": [
+        "Phenom",
+        "LinkedIn Ads"
+      ],
+      "problem": "Someone who just signed up for a newsletter has a different reason for hearing from us than someone who registered for a specific role.",
+      "built": "I select audiences by location and prior activity from a database of about two million contacts. I write campaign copy and build automated follow-ups for newsletter sign-ups and role registrations.",
+      "impact": [
+        "I reviewed October opens, clicks and application activity, then revised subject lines, graphics and copy for subsequent sends.",
+        "I also refine career-site chatbot answers so candidates get accurate information in the same voice."
+      ]
+    },
+    {
+      "id": "aurelia-demark-campaigns",
+      "title": "Planning a jewelry launch around the engraving deadline",
+      "date": "Aurelia Demark Fine Jewelry · 2026",
+      "summary": "I plan email and social content around what the studio can make, personalize and deliver in time for a gift.",
+      "tags": [
+        "Email",
+        "Strategy",
+        "Analytics",
+        "Content Ops"
+      ],
+      "tools": [
+        "Klaviyo",
+        "Mailchimp",
+        "Shopify",
+        "Google Analytics"
+      ],
+      "problem": "A personalized pendant has two deadlines that matter to a customer: the day they want to give it and the day the engraver needs the order.",
+      "built": "I shaped holiday messaging around the hand-engraving cutoff, wrote about the pieces customers could personalize and adapted product copy for email, social and the website. For email campaigns, I use purchase history, interests and location to select audiences.",
+      "impact": [
+        "Customers could see which pieces qualified for engraving and when to place an order.",
+        "I built monthly and quarterly reporting that brought store, website and social performance into one view for the founder."
+      ]
     },
     {
       "id": "adapt-forward-dashboard",
       "date": "February 2026",
-      "title": "LinkedIn Marketing Intelligence Platform | Adapt Forward",
-      "summary": "Built a single reporting system for LinkedIn and website performance so leadership could review weekly metrics in one exec-ready view.",
-      "tags": ["Analytics", "Automation", "B2B"],
-      "tools": ["Claude/Claude Code", "Codex", "spreadsheets", "LinkedIn analytics", "website analytics"],
-      "problem": "Marketing performance data for LinkedIn and website activity existed across separate exports and manual reports which made it difficult for leadership to evaluate channel performance or track KPI trends week to week. Reporting required manual compilation and lacked a consistent framework for measuring engagement follower growth and lead generation performance.",
-      "built": "I designed and built a centralized marketing intelligence dashboard that combines LinkedIn analytics and marketing performance data into one reporting system. The dashboard standardizes key KPIs such as impressions engagement rate follower growth and post performance. It visualizes trends through engagement charts post level analytics and performance summaries. I also created a recommendation layer that analyzes activity and surfaces opportunities to improve growth strategy content performance and lead generation. The system highlights top performing posts engagement patterns and follower trends so marketing decisions can be based on clear data insights.",
+      "title": "What should Adapt Forward post next?",
+      "summary": "I brought LinkedIn and website reporting into one dashboard so the team could use last week’s performance to plan the next week’s content.",
+      "tags": [
+        "Analytics",
+        "Automation",
+        "B2B"
+      ],
+      "tools": [
+        "Claude/Claude Code",
+        "Codex",
+        "spreadsheets",
+        "LinkedIn analytics",
+        "website analytics"
+      ],
+      "problem": "LinkedIn exports and website reports made it hard to see which posts earned attention and which prompted a click.",
+      "built": "I built a dashboard with weekly trends, post-level results and a recommendations view. I used it to compare impressions, engagement and clicks as I planned content.",
       "impact": [
-        "Reduced manual reporting by creating a single reporting source for LinkedIn performance",
-        "Enabled leadership to review marketing performance in one executive ready dashboard",
-        "Improved visibility into engagement trends top performing content and audience growth",
-        "Provided automated recommendations to improve follower growth and lead generation performance"
+        "Leadership could review both channels in one place.",
+        "The post-level view made it possible to compare individual posts with the broader trend."
       ],
       "screenshots": [
         "./assets/img/linkedinhomepage.png",
         "./assets/img/linkedinpostperformance.png",
         "./assets/img/linkedinrecomendations.png"
       ],
-      "loomUrl": ""
+      "loomUrl": "",
+      "screenshotHeading": "Dashboard views"
     },
     {
       "id": "digital-portfolio-optimization-dana-yurglich",
-      "date": "Present",
-      "title": "Website Redesign and Content Optimization | Dana Yurglich",
-      "summary": "Rebuilding Dana Yurglich's Squarespace portfolio by organizing thousands of styling images, optimizing performance, and improving SEO-focused content structure.",
+      "date": "Dana Yurglich Styling · In progress",
+      "title": "Editing a stylist’s portfolio",
+      "summary": "I’m working through thousands of images with Dana Yurglich to turn an editorial archive into a Squarespace portfolio.",
       "tags": [
-        "Squarespace",
-        "Website Strategy",
-        "SEO",
-        "Content Architecture",
-        "Portfolio Design",
-        "UX Optimization",
-        "Performance Optimization",
-        "Mobile Optimization"
+        "Content Ops",
+        "Strategy",
+        "Web"
       ],
       "tools": [
         "Squarespace",
@@ -62,16 +93,13 @@
         "Content architecture planning",
         "Mobile UX optimization"
       ],
-      "problem": "Dana Yurglich’s Squarespace portfolio website contains thousands of images from past styling projects across campaigns editorial shoots and brand collaborations. Much of the content existed in large unorganized photo archives which made it difficult to structure the portfolio in a clear way for visitors. Image file sizes were extremely large which slowed site performance and created challenges for page load speed and mobile viewing. The site structure and written copy also needed improvement to strengthen search visibility and present Dana’s work in a cleaner more strategic way.",
-      "built": "I am auditing Dana’s full archive of styling work and organizing thousands of images into a structured portfolio system within her Squarespace website. This includes selecting the strongest visuals from campaigns editorials and runway projects then categorizing them into a clear navigation flow that allows visitors to easily explore her work.\n\nI am also developing new website copy that better communicates Dana’s brand positioning while improving visibility across search engines and AI driven search platforms. The goal is to create a clean professional digital portfolio that clearly highlights her styling projects and industry collaborations.\n\nIn addition I am optimizing all website assets by converting large image files into web optimized formats and resizing them so the site loads quickly while maintaining high visual quality. I am also refining the mobile experience within Squarespace to ensure the portfolio displays clearly and performs well across different devices.",
+      "problem": "A prospective client needs to find relevant styling work without paging through years of shoots.",
+      "built": "I’m selecting images by project, grouping editorial and runway work, rewriting page copy and resizing photography for smaller screens.",
       "impact": [
-        "Organizing and curating thousands of portfolio images into a structured digital portfolio",
-        "Improving website speed through image compression and asset optimization",
-        "Developing SEO optimized and AI searchable website copy",
-        "Improving mobile responsiveness and overall user experience",
-        "Creating a clearer portfolio structure to showcase styling work and brand collaborations"
+        "The previews show how the new project groupings are taking shape.",
+        "Image preparation and mobile layout review are ongoing."
       ],
-      "screenshotHeading": "Sneak Peek:",
+      "screenshotHeading": "Redesign in progress",
       "screenshots": [
         "./assets/img/danasneakpeek1.png",
         "./assets/img/danasneakpeek2.png"
@@ -82,18 +110,12 @@
     },
     {
       "id": "social-media-strategy-content-development-dana-yurglich",
-      "date": "Present",
-      "title": "Social Media Strategy and Content Development | Dana Yurglich",
-      "summary": "Building and managing Dana Yurglich's Instagram and Facebook strategy through structured scheduling, visual storytelling formats, and engagement-focused content planning.",
+      "date": "Dana Yurglich Styling · In progress",
+      "title": "From styling shoot to social post",
+      "summary": "I turn Dana Yurglich’s editorial and runway work into weekly Instagram and Facebook content.",
       "tags": [
-        "Social Media Strategy",
-        "Instagram Marketing",
-        "Content Creation",
-        "Reels Strategy",
-        "Carousel Content",
-        "Buffer",
-        "Content Scheduling",
-        "Digital Portfolio"
+        "Content Ops",
+        "Social"
       ],
       "tools": [
         "Instagram",
@@ -102,16 +124,13 @@
         "Content calendar planning",
         "Reels and carousel production"
       ],
-      "problem": "Dana Yurglich’s social media presence serves as an important platform for showcasing styling projects and industry collaborations. However consistent posting, strategic content planning, and engagement focused formats were needed to grow visibility and strengthen audience interaction across Instagram and Facebook. Without a structured content workflow it was difficult to maintain a steady posting schedule and maximize the reach of visual portfolio content.",
-      "built": "I am developing and managing Dana’s social media content strategy across Instagram and Facebook. This includes creating visual content formats such as reels carousel posts and portfolio highlights that showcase her styling work from editorial shoots fashion events and brand collaborations.\n\nI plan and schedule weekly content using Buffer which allows posts to be organized in advance and automatically published across platforms. This system helps maintain a consistent posting schedule while allowing time to focus on developing engaging content.\n\nI am also experimenting with reel formats and carousel storytelling to highlight styling projects in a more dynamic way that performs well within platform algorithms. The goal is to increase engagement strengthen brand visibility and position Dana’s social media as a digital portfolio for her styling work.",
+      "problem": "A finished shoot can yield dozens of images. The challenge is choosing a sequence that tells the story of the styling.",
+      "built": "I edit reels, sequence carousels and schedule the week in Buffer. A reel can show a look in motion, while a carousel gives individual details room to stand on their own.",
       "impact": [
-        "Creating reels and carousel posts designed to increase engagement and reach",
-        "Implementing a structured weekly posting workflow using Buffer",
-        "Improving consistency of content publishing across Instagram and Facebook",
-        "Increasing engagement through visual storytelling and styling portfolio highlights",
-        "Strengthening Dana’s social media presence as a platform for showcasing styling work"
+        "One weekly calendar covers both channels.",
+        "The examples below show the difference between a reel edit and a still-image post."
       ],
-      "screenshotHeading": "Content Examples:",
+      "screenshotHeading": "Selected posts",
       "screenshots": [
         "./assets/img/reelexample.mov",
         "./assets/img/photoexample.PNG"
@@ -121,17 +140,69 @@
       "loomUrl": ""
     },
     {
-      "id": "founder-operator-envie-boutique",
-      "date": "2021-2023",
-      "title": "Founder & Operator | Envie Boutique",
-      "summary": "Launched and operated Envie as an online and pop-up boutique, managing sourcing, merchandising, e-commerce, marketing, and financial operations from age 17 through 2023.",
+      "id": "ai-powered-marketing-analytics-assistant",
+      "date": "Adapt Forward · January 2026",
+      "title": "Turning channel exports into a weekly brief",
+      "summary": "At Adapt Forward, I built a custom GPT to help interpret LinkedIn and website reports.",
       "tags": [
-        "Entrepreneurship",
-        "E-commerce",
-        "Fashion Retail",
-        "Social Media",
-        "SEO",
-        "Operations"
+        "AI",
+        "Analytics",
+        "Automation"
+      ],
+      "tools": [
+        "Custom GPT",
+        "LinkedIn analytics",
+        "website analytics",
+        "spreadsheets",
+        "exported dashboards"
+      ],
+      "problem": "A spreadsheet tells you what changed. The weekly report also needed to explain which changes deserved attention.",
+      "built": "I gave the assistant KPI definitions and a consistent brief format. It works from the exports I supply and drafts a summary of changes worth checking.",
+      "impact": [
+        "The same reporting questions can be applied to each new export.",
+        "The brief gives me a starting point for checking trends against the underlying data."
+      ],
+      "screenshotHeading": "Analytics assistant",
+      "screenshots": [
+        "./assets/img/dataanalystgpt.jpeg"
+      ],
+      "loomUrl": ""
+    },
+    {
+      "id": "ai-powered-marketing-strategy-assistant-adapt-forward",
+      "date": "Adapt Forward · October 2025",
+      "title": "A planning assistant for B2B content",
+      "summary": "I configured a custom GPT for Adapt Forward to help turn industry topics into LinkedIn content ideas.",
+      "tags": [
+        "AI",
+        "Strategy",
+        "Content Ops"
+      ],
+      "tools": [
+        "Custom GPT",
+        "B2B marketing frameworks",
+        "LinkedIn strategy guidance",
+        "content planning workflows"
+      ],
+      "problem": "A topic can be relevant to an industry and still make a weak post. I wanted a consistent way to explore the angle before drafting.",
+      "built": "I built instructions around the audience, B2B messaging and LinkedIn formats, then used the assistant to develop and compare possible directions.",
+      "impact": [
+        "The output provides candidate angles and talking points for editorial review."
+      ],
+      "screenshotHeading": "Planning assistant",
+      "screenshots": [
+        "./assets/img/marketingexpertgpt.jpeg"
+      ],
+      "loomUrl": ""
+    },
+    {
+      "id": "founder-operator-envie-boutique",
+      "date": "June 2022–May 2023",
+      "title": "Running Envie Boutique",
+      "summary": "I founded an online and pop-up clothing boutique and handled the buying, merchandising, promotion and bookkeeping.",
+      "tags": [
+        "Strategy",
+        "E-commerce"
       ],
       "tools": [
         "Wix",
@@ -140,115 +211,88 @@
         "Atlanta Apparel Market",
         "COTERIE New York"
       ],
-      "problem": "In 2021, I launched Envie, an online and pop-up clothing boutique created from my passion for fashion and entrepreneurship. I started the business at 17 years old and operated it until 2023 when I left to attend Palm Beach Atlantic University. Through Envie, I gained hands-on experience managing every aspect of a retail business, from product sourcing and marketing to e-commerce operations and financial management.",
-      "built": "I developed Envie as both an online boutique and a pop-up retail experience, allowing me to build relationships with customers in the local community while also selling through an e-commerce platform. I attended local markets and vendor pop-ups to showcase collections and grow brand awareness.\n\nTo source inventory, I researched seasonal trends and attended major fashion trade markets including Atlanta Apparel Market at AmericasMart Atlanta and COTERIE New York, where boutique owners preview and purchase upcoming seasonal collections. These experiences helped me understand how to identify trending styles, forecast seasonal demand, and curate collections aligned with current fashion trends.",
+      "problem": "Every item I promoted was also an item I had chosen, bought and needed to sell.",
+      "built": "I sourced clothing at Atlanta Apparel Market and COTERIE New York, photographed collections, wrote Wix product listings and sold pieces in person at local pop-ups.",
       "impact": [
-        "Founded and operated a fashion boutique at age 17",
-        "Built and managed a full e-commerce website using Wix",
-        "Attended fashion trade markets including Atlanta Apparel Market and COTERIE New York to source inventory",
-        "Curated seasonal collections based on trend forecasting and customer demand",
-        "Organized and participated in local pop-up markets and community vendor events",
-        "Produced product photoshoots and managed all visual merchandising",
-        "Uploaded product listings including pricing, descriptions, and inventory management",
-        "Managed the brand's Instagram account and social media marketing",
-        "Created and maintained a blog on the website to support SEO and organic traffic",
-        "Maintained financial records and bookkeeping using QuickBooks",
-        "Managed sales tracking, expenses, and business tax organization",
-        "Launching Envie gave me early entrepreneurial experience and taught me how to run a business end to end across merchandising, marketing, brand development, financial organization, and e-commerce operations."
+        "I managed inventory across the website and pop-ups.",
+        "I ran the shop’s Instagram and tracked sales and expenses in QuickBooks."
       ],
       "screenshots": [
         "./assets/img/EnviePopup.png"
       ],
-      "screenshotHeading": "Brand Example:",
+      "screenshotHeading": "At a pop-up",
       "siteUrl": "https://www.instagram.com/shopenviestyle/",
       "siteLabel": "View Instagram",
       "loomUrl": ""
     },
     {
-      "id": "ai-powered-marketing-analytics-assistant",
-      "date": "January 2026",
-      "title": "AI Powered Marketing Analytics Assistant | Adapt Forward",
-      "summary": "Built a custom GPT that evaluates LinkedIn and website analytics, computes core marketing KPIs, and turns raw data into clear strategic recommendations.",
-      "tags": ["AI", "Analytics", "Automation", "Marketing Intelligence"],
-      "tools": ["Custom GPT", "LinkedIn analytics", "website analytics", "spreadsheets", "exported dashboards"],
-      "problem": "To improve how I analyze marketing performance data, I built a custom GPT designed to evaluate LinkedIn and website analytics and surface meaningful insights. The goal was to create a system that helps translate raw marketing data into clear, strategic recommendations.",
-      "built": "I configured the assistant with structured instructions and uploaded calculation frameworks for key marketing metrics such as engagement rate, impressions, reach, and performance trends. The system analyzes only user-provided data including spreadsheets, exported dashboards, and performance tables.\n\nBy embedding the formulas and analytical logic directly into the model’s instructions, the assistant can compute key performance indicators, validate datasets, and identify patterns that influence campaign performance.",
-      "impact": [
-        "Calculates core marketing metrics such as engagement rate, impressions, and performance ratios",
-        "Reviews LinkedIn and website analytics from spreadsheets or exported dashboard data",
-        "Identifies trends, anomalies, and performance drivers",
-        "Surfaces insights that may be missed when manually reviewing large datasets",
-        "Produces clear summaries to support data-driven marketing decisions",
-        "Acts as a marketing analytics support tool that helps move from raw data to actionable insights more efficiently"
-      ],
-      "screenshotHeading": "Assistant Example:",
-      "screenshots": [
-        "./assets/img/dataanalystgpt.jpeg"
-      ],
-      "loomUrl": ""
-    },
-    {
-      "id": "ai-powered-marketing-strategy-assistant-adapt-forward",
-      "date": "October 2025",
-      "title": "AI-Powered Marketing Strategy Assistant | Adapt Forward",
-      "summary": "Built a custom GPT to support Adapt Forward's marketing strategy by identifying industry trends, generating strategic content ideas, and guiding LinkedIn best-practice decisions.",
-      "tags": ["AI", "Strategy", "Content Ops", "LinkedIn", "B2B"],
-      "tools": ["Custom GPT", "B2B marketing frameworks", "LinkedIn strategy guidance", "content planning workflows"],
-      "problem": "To support marketing strategy and content development for Adapt Forward, I built a custom GPT designed to act as a marketing strategy assistant. The goal was to create a system that helps quickly identify relevant industry trends, generate strategic content ideas, and provide guidance on LinkedIn marketing best practices.",
-      "built": "I configured the assistant with structured instructions focused on B2B marketing strategy, LinkedIn growth practices, and content development. The system is designed to help evaluate marketing ideas, identify trending topics within the industry, and guide content strategy decisions based on current platform best practices.\n\nBy embedding strategic frameworks and marketing guidance directly into the assistant’s configuration, the tool can help analyze marketing opportunities, refine messaging, and support more informed decision-making for content and brand positioning.",
-      "impact": [
-        "Identifies trending topics and relevant industry conversations for LinkedIn content",
-        "Provides guidance on LinkedIn best practices to improve engagement and reach",
-        "Assists in generating strategic marketing ideas and campaign directions",
-        "Supports thought leadership and content planning",
-        "Helps refine messaging and positioning for marketing initiatives",
-        "Streamlines strategy development with faster, more consistent decision support aligned to industry and platform trends"
-      ],
-      "screenshotHeading": "Assistant Example:",
-      "screenshots": [
-        "./assets/img/marketingexpertgpt.jpeg"
-      ],
-      "loomUrl": ""
-    },
-    {
       "id": "ai-built-personal-marketing-portfolio",
       "date": "March 2026",
-      "title": "AI-Built Personal Marketing Portfolio",
-      "summary": "Built a full personal portfolio website using AI-assisted coding to showcase case studies, communicate experience, and provide a central hub for recruiters and collaborators.",
-      "tags": ["AI", "Web Development", "Portfolio", "Marketing", "Analytics"],
-      "tools": ["Codex", "HTML", "CSS", "JavaScript", "AI-assisted coding workflows"],
-      "problem": "I built my personal marketing portfolio website to create a resume that would stand out beyond a traditional document. Instead of designing a static portfolio in tools like Canva, I decided to apply my AI and technical skills by building a fully functioning website using AI-assisted coding.\n\nThe goal was to create a platform that clearly communicates my experience, showcases my case studies, and allows recruiters or collaborators to easily understand my work and contact me.",
-      "built": "I used Codex to develop the structure and functionality of the site, guiding the AI through prompts to generate the code needed to build the application. Through this process, I learned how to translate ideas into working components by collaborating with AI to develop the site architecture, layout, and functionality.\n\nAs I built the project, I iterated on the design, uploaded images, connected navigation between pages, and refined the structure so the site clearly presents my professional work. The result is a streamlined portfolio that highlights projects, communicates my positioning as a marketing strategist leveraging AI and analytics, and provides a central hub for my work.",
+      "title": "Building this portfolio with Codex",
+      "summary": "I used AI-assisted coding to build the site you’re reading, from the page structure to the searchable project collection.",
+      "tags": [
+        "AI",
+        "Web"
+      ],
+      "tools": [
+        "Codex",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "AI-assisted coding workflows"
+      ],
+      "problem": "I wanted hiring managers to be able to look inside a project after reading a single line on my résumé.",
+      "built": "I used Codex to iterate on HTML, CSS and JavaScript, connected the pages and added project images and filters.",
       "impact": [
-        "Built a fully functional personal portfolio website using AI-assisted coding",
-        "Leveraged Codex to generate and iterate on website code and functionality",
-        "Structured the site to showcase case studies and marketing projects",
-        "Implemented navigation, page linking, and layout components",
-        "Uploaded and integrated visual assets to support project storytelling",
-        "Designed the site to clearly communicate skills in marketing, analytics, and AI systems",
-        "Created an accessible platform for recruiters and collaborators to explore my work",
-        "Building this portfolio strengthened AI-assisted coding, website structure, and digital product iteration skills while showcasing both marketing strategy and systems-building capabilities"
+        "Each project can be opened and linked to individually.",
+        "Visitors can browse the work, download my résumé or contact me directly."
       ],
       "screenshot": "",
       "loomUrl": ""
     },
     {
+      "id": "microsoft-company-analysis",
+      "date": "December 2025",
+      "title": "Microsoft’s cloud business",
+      "summary": "For a university assignment, I studied how cloud services and AI investment shaped Microsoft’s competitive position.",
+      "tags": [
+        "Strategy",
+        "Research"
+      ],
+      "tools": [
+        "Financial statement analysis",
+        "Industry benchmarking",
+        "SWOT framework",
+        "Competitive analysis"
+      ],
+      "problem": "Which parts of Microsoft’s growth story did its financial statements support?",
+      "built": "I compared financial trends with industry benchmarks and used a SWOT analysis to organize the opportunities and risks.",
+      "impact": [
+        "The final paper connects the financial evidence to strategic recommendations."
+      ],
+      "screenshot": "",
+      "loomUrl": "./assets/docs/microsoft-company-analysis-dec-2025.pdf",
+      "ctaLabel": "Open Case Study PDF"
+    },
+    {
       "id": "google-analytics-certification-google-skillshop",
       "date": "September 2025",
-      "title": "Google Analytics Certification | Google Skillshop",
-      "summary": "Completed Google Analytics Certification to strengthen skills in measuring website performance, interpreting user behavior, and applying analytics insights to marketing strategy.",
-      "tags": ["Certification", "Analytics", "Google Analytics", "Marketing"],
-      "tools": ["Google Skillshop", "Google Analytics", "analytics dashboards", "conversion reports"],
-      "problem": "To strengthen my ability to measure and interpret marketing performance, I earned the Google Analytics Certification through Google Skillshop. The certification focuses on understanding how to collect, analyze, and interpret website data to support more informed marketing decisions.\n\nThis training reinforced my ability to move beyond surface-level metrics and evaluate how users interact with digital platforms, helping identify opportunities to improve marketing performance and user experience.",
-      "built": "Through the certification program, I developed a deeper understanding of how analytics platforms track user behavior across websites and how marketers can use that data to evaluate campaign effectiveness.\n\nThe coursework covered core analytics concepts including traffic acquisition, engagement metrics, conversion tracking, and interpreting reports to understand how users move through a website.\n\nBy learning how to structure and interpret analytics reports, I gained the ability to translate raw performance data into insights that support marketing strategy and optimization.",
+      "title": "Google Analytics coursework",
+      "summary": "I earned a Google Analytics certificate through Google Skillshop in September 2025.",
+      "tags": [
+        "Analytics",
+        "Education"
+      ],
+      "tools": [
+        "Google Skillshop",
+        "Google Analytics",
+        "analytics dashboards",
+        "conversion reports"
+      ],
+      "problem": "I wanted a clearer way to follow what someone does after arriving at a website from a campaign.",
+      "built": "The coursework covered acquisition, engagement and conversions. I now use those distinctions when looking at campaign traffic and customer behavior.",
       "impact": [
-        "Understanding how website traffic is tracked and measured using Google Analytics",
-        "Analyzing acquisition channels to determine where users are coming from",
-        "Interpreting engagement metrics such as sessions, bounce rate, and user behavior",
-        "Evaluating conversion performance and marketing campaign effectiveness",
-        "Identifying trends and opportunities for website and marketing optimization",
-        "Using analytics dashboards to translate performance data into actionable insights",
-        "Strengthened ability to make data-driven marketing decisions using measurable user behavior and performance metrics"
+        "At Aurelia Demark, I use Google Analytics alongside Shopify data to inform campaign planning."
       ],
       "screenshot": "",
       "siteUrl": "https://skillshop.credential.net/9aa42791-94b1-44a0-836c-3718d875d3d7",
