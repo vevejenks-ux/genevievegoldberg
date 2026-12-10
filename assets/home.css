@@ -40,8 +40,14 @@ nav a:hover { text-decoration: underline; }
 h1 { font-size: clamp(4rem, 8.2vw, 8rem); letter-spacing: -.072em; line-height: .95; margin: .27em 0; }
 .specialty { font-size: clamp(1.03rem, 1.6vw, 1.4rem); }
 .button { display: inline-flex; gap: 1.7rem; align-items: center; text-decoration: none; background: var(--ink); color: var(--paper); padding: .8rem 1.2rem; margin-top: 1.5rem; }
-.portrait { position: relative; transform: rotate(2deg); border: clamp(8px, 1vw, 15px) solid var(--paper); box-shadow: -15px 14px 0 var(--linden); }
-.portrait img { display: block; width: 100%; aspect-ratio: 1/1.04; object-fit: cover; object-position: center 30%; }
+.portrait {
+  width: min(100%, 365px);
+  justify-self: center;
+  padding: 6px;
+  border: 1px solid var(--paper);
+  border-radius: 50% 50% 0 0 / 38% 38% 0 0;
+}
+.portrait img { display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: center 27%; border-radius: inherit; }
 .wave-divider {
   display: block;
   width: 100%;
@@ -88,7 +94,7 @@ footer h2 { margin: .3em 0 .45em; font-size: clamp(3.6rem, 8vw, 7.5rem); }
   .wrap { width: 89%; }
   .cover-grid, .split, .experience-grid, .projects { grid-template-columns: 1fr; gap: 2rem; }
   .mast { min-height: 62px; padding-inline: 5.5%; }
-  .portrait { width: 72%; max-width: 340px; justify-self: end; }
+  .portrait { width: min(76%, 285px); }
   .cover-grid { padding-block: 2.5rem; }
   h1 { font-size: clamp(3.6rem, 13vw, 6rem); }
   .projects { gap: 2.3rem; }
