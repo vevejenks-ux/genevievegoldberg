@@ -106,7 +106,7 @@ body { font-family: "DM Sans", Arial, sans-serif; }
 .recruiter-links { max-width: 39rem; margin-inline: auto; }
 .recruiter-links a {
   display: grid;
-  text-align: center;
+  text-align: start;
   padding: 1rem .4rem;
   border-bottom: 1px solid #878557;
   text-decoration: none;
