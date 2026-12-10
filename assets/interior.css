@@ -206,3 +206,22 @@ body[data-page="case-studies"] .page-intro :is(h1, p, .eyebrow) { color: inherit
 }
 #projects-grid .project-toggle:hover { background: #393824; }
 #projects-grid :is(.tag-list, .tool-list) { display: none; }
+
+.project-reading { padding-block: clamp(2rem, 6vw, 5rem); }
+.project-reading-header {
+  padding: clamp(1.25rem, 5vw, 4rem);
+  background: #d29e9e;
+  color: #29291d;
+}
+.project-reading-header h1 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  line-height: 1.08;
+  max-width: 22ch;
+}
+.project-reading-header p:last-child, .project-reading-body > p, .project-reading-body > ul {
+  max-width: 68ch;
+}
+.project-reading-body { margin-block: 2.5rem; }
+.project-reading-body > h2 { margin-top: 2rem; }
+.project-return { border-top: 1px solid #878557; padding-top: 1.5rem; }
+#all-projects { scroll-margin-top: 6rem; }
