@@ -9,7 +9,7 @@
       content="Explore Genevieve Goldberg’s email campaigns, e-commerce work, marketing dashboards and content projects for Baptist Health, Aurelia Demark and Adapt Forward."
     />
     <link rel="stylesheet" href="./assets/styles.css?v=6811117" />
-    <link rel="stylesheet" href="./assets/interior.css" />
+    <link rel="stylesheet" href="./assets/interior.css?v=projects-showcase-1" />
   </head>
   <body data-page="case-studies">
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -31,9 +31,30 @@
         <div class="container">
           <p class="eyebrow">Selected work</p>
           <h1>Marketing <em>projects</em></h1>
-          <p>
-            Start with a Baptist Health email campaign, a holiday promotion for Aurelia Demark or the reporting dashboard I built for Adapt Forward. Open a project to see the decisions behind it.
-          </p>
+          <p>See how I build campaigns, make sense of performance, and turn what I learn into the next marketing decision.</p>
+          <div class="work-spotlight" aria-label="Featured case studies">
+            <a href="./case-studies.html?featured=email#baptist-health-email">
+              <span class="eyebrow">Recruitment email</span>
+              <strong>Baptist Health</strong>
+              <span>Use campaign results to write the next email.</span>
+            </a>
+            <a href="./case-studies.html?featured=ecommerce#aurelia-demark-campaigns">
+              <span class="eyebrow">E-commerce campaigns</span>
+              <strong>Aurelia Demark</strong>
+              <span>Plan a holiday promotion around a real fulfillment deadline.</span>
+            </a>
+            <a href="./case-studies.html?featured=analytics#adapt-forward-dashboard">
+              <span class="eyebrow">Analytics &amp; reporting</span>
+              <strong>Adapt Forward</strong>
+              <span>Bring channel metrics together to decide what to post next.</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section project-library" aria-labelledby="all-projects">
+        <div class="container">
+          <h2 id="all-projects">All projects</h2>
 
           <div class="controls" aria-label="Project search and filters">
             <label for="project-search" class="sr-only">Search projects</label>
@@ -53,11 +74,7 @@
               <button class="chip" aria-pressed="false" data-filter="Content Ops" type="button">Content Ops</button>
             </div>
           </div>
-        </div>
-      </section>
 
-      <section class="section">
-        <div class="container">
           <div id="results-meta" class="results-meta" aria-live="polite"></div>
           <div id="projects-grid" class="project-grid" aria-live="polite"></div>
           <p id="empty-state" class="empty-state" hidden>No matching projects. Try a different keyword or turn off a filter.</p>
