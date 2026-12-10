@@ -278,6 +278,82 @@
       .replace(/'/g, "&#039;");
   }
 
+  function projectDetails(project) {
+    const impacts = (project.impact || [])
+      .map((line) => `<li>${escapeHtml(line)}</li>`)
+      .join("");
+    const ctaLabel = project.ctaLabel || "Watch Loom";
+    const ctaLink = project.loomUrl || "";
+    const siteLabel = project.siteLabel || "View Current Site";
+    const siteLink = project.siteUrl || "";
+    const actionButtons = [];
+    if (ctaLink) {
+      actionButtons.push(
+        `<a class="btn btn-primary" href="${escapeHtml(ctaLink)}" target="_blank" rel="noopener noreferrer">${escapeHtml(ctaLabel)}</a>`
+      );
+    }
+    if (siteLink) {
+      actionButtons.push(
+        `<a class="btn btn-link" href="${escapeHtml(siteLink)}" target="_blank" rel="noopener noreferrer">${escapeHtml(siteLabel)}</a>`
+      );
+    }
+    const ctaBlock = actionButtons.length > 0
+      ? `
+          <div class="card-actions">
+            ${actionButtons.join("")}
+          </div>
+        `
+      : "";
+    const screenshotHeading = project.screenshotHeading || "Screenshots";
+    const screenshotSources = Array.isArray(project.screenshots) && project.screenshots.length > 0
+      ? project.screenshots
+      : (project.screenshot ? [project.screenshot] : []);
+    const hasVideo = screenshotSources.some((src) => /\.(mp4|mov|webm|ogg)$/i.test(src));
+    const screenshotItems = screenshotSources
+      .map((src, idx) => {
+        const safeSrc = escapeHtml(src);
+        const isVideo = /\.(mp4|mov|webm|ogg)$/i.test(src);
+        if (isVideo) {
+          return `
+          <div class="screenshot screenshot-video">
+            <video controls preload="metadata" playsinline muted>
+              <source src="${safeSrc}" />
+              Your browser does not support this video format.
+            </video>
+          </div>
+        `;
+        }
+        return `
+          <div class="screenshot">
+            <img src="${safeSrc}" alt="Screenshot ${idx + 1} for ${escapeHtml(project.title)}" loading="lazy" />
+          </div>
+        `;
+      })
+      .join("");
+    const screenshotBlock = screenshotItems
+      ? `
+          <h2>${escapeHtml(screenshotHeading)}</h2>
+          <div class="screenshot-grid${hasVideo ? " has-video" : ""}">
+            ${screenshotItems}
+          </div>
+        `
+      : "";
+    return `
+              <h2>The brief</h2>
+              <p>${escapeHtml(project.problem)}</p>
+
+              <h2>My work</h2>
+              <p>${escapeHtml(project.built)}</p>
+
+              <h2>What came out of it</h2>
+              <ul>${impacts}</ul>
+
+              ${screenshotBlock}
+
+              ${ctaBlock}
+    `;
+  }
+
   function renderProjects() {
     const grid = document.getElementById("projects-grid");
     const emptyState = document.getElementById("empty-state");
@@ -300,69 +376,9 @@
     emptyState.hidden = true;
     grid.innerHTML = visibleProjects
       .map((project) => {
-        const impacts = (project.impact || [])
-          .map((line) => `<li>${escapeHtml(line)}</li>`)
-          .join("");
         const projectDate = project.date
           ? `<p class="project-date">${escapeHtml(project.date)}</p>`
           : "";
-        const ctaLabel = project.ctaLabel || "Watch Loom";
-        const ctaLink = project.loomUrl || "";
-        const siteLabel = project.siteLabel || "View Current Site";
-        const siteLink = project.siteUrl || "";
-        const actionButtons = [];
-        if (ctaLink) {
-          actionButtons.push(
-            `<a class="btn btn-primary" href="${escapeHtml(ctaLink)}" target="_blank" rel="noopener noreferrer">${escapeHtml(ctaLabel)}</a>`
-          );
-        }
-        if (siteLink) {
-          actionButtons.push(
-            `<a class="btn btn-link" href="${escapeHtml(siteLink)}" target="_blank" rel="noopener noreferrer">${escapeHtml(siteLabel)}</a>`
-          );
-        }
-        const ctaBlock = actionButtons.length > 0
-          ? `
-              <div class="card-actions">
-                ${actionButtons.join("")}
-              </div>
-            `
-          : "";
-        const screenshotHeading = project.screenshotHeading || "Screenshots";
-        const screenshotSources = Array.isArray(project.screenshots) && project.screenshots.length > 0
-          ? project.screenshots
-          : (project.screenshot ? [project.screenshot] : []);
-        const hasVideo = screenshotSources.some((src) => /\.(mp4|mov|webm|ogg)$/i.test(src));
-        const screenshotItems = screenshotSources
-          .map((src, idx) => {
-            const safeSrc = escapeHtml(src);
-            const isVideo = /\.(mp4|mov|webm|ogg)$/i.test(src);
-            if (isVideo) {
-              return `
-              <div class="screenshot screenshot-video">
-                <video controls preload="metadata" playsinline muted>
-                  <source src="${safeSrc}" />
-                  Your browser does not support this video format.
-                </video>
-              </div>
-            `;
-            }
-            return `
-              <div class="screenshot">
-                <img src="${safeSrc}" alt="Screenshot ${idx + 1} for ${escapeHtml(project.title)}" loading="lazy" />
-              </div>
-            `;
-          })
-          .join("");
-        const screenshotBlock = screenshotItems
-          ? `
-              <h4>${escapeHtml(screenshotHeading)}</h4>
-              <div class="screenshot-grid${hasVideo ? " has-video" : ""}">
-                ${screenshotItems}
-              </div>
-            `
-          : "";
-
         return `
           <article class="card project-card" id="card-${escapeHtml(project.id)}">
             <div class="project-header">
@@ -371,26 +387,8 @@
                 <h3>${escapeHtml(project.title)}</h3>
                 <p class="project-summary">${escapeHtml(project.summary)}</p>
               </div>
-              <button class="btn btn-link project-toggle" data-project-id="${escapeHtml(project.id)}" aria-expanded="false" aria-label="Details for ${escapeHtml(project.title)}" aria-controls="panel-${escapeHtml(project.id)}">Details</button>
+              <a class="btn btn-link project-toggle" href="${projectUrl(project.id)}">View project</a>
             </div>
-
-            <div class="tag-list">${createBadgeList(project.tags)}</div>
-            <div class="tool-list">${createBadgeList(project.tools)}</div>
-
-            <section class="project-accordion" id="panel-${escapeHtml(project.id)}" hidden>
-              <h4>The brief</h4>
-              <p>${escapeHtml(project.problem)}</p>
-
-              <h4>My work</h4>
-              <p>${escapeHtml(project.built)}</p>
-
-              <h4>What came out of it</h4>
-              <ul>${impacts}</ul>
-
-              ${screenshotBlock}
-
-              ${ctaBlock}
-            </section>
           </article>
         `;
       })
@@ -398,78 +396,39 @@
 
     registerRevealElements(grid);
     openProjectFromHash();
-    syncProjectMediaPlayback();
   }
 
-  function syncProjectMediaPlayback() {
-    const videos = Array.from(document.querySelectorAll("#projects-grid .project-accordion video"));
-    videos.forEach((video) => {
-      video.pause();
-      video.muted = true;
-    });
-
-    if (mediaObserver) {
-      mediaObserver.disconnect();
-      mediaObserver = null;
-    }
-
-    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduceMotion || videos.length === 0 || !("IntersectionObserver" in window)) return;
-
-    mediaObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          const video = entry.target;
-          if (!(video instanceof HTMLVideoElement)) return;
-
-          const panel = video.closest(".project-accordion");
-          const panelVisible = panel ? !panel.hidden : true;
-          const shouldPlay = panelVisible && entry.isIntersecting && entry.intersectionRatio >= 0.6;
-
-          if (!shouldPlay) {
-            video.pause();
-            return;
-          }
-
-          const playPromise = video.play();
-          if (playPromise && typeof playPromise.catch === "function") {
-            playPromise.catch(() => {});
-          }
-        });
-      },
-      { threshold: [0.6] }
-    );
-
-    videos.forEach((video) => mediaObserver.observe(video));
-  }
-
-  function setProjectOpen(projectId, open) {
-    const button = document.querySelector(`.project-toggle[data-project-id="${CSS.escape(projectId)}"]`);
-    const panel = document.getElementById(`panel-${projectId}`);
-    if (!button || !panel) return;
-
-    button.setAttribute("aria-expanded", String(open));
-    button.textContent = open ? "Close" : "Details";
-    panel.hidden = !open;
-    syncProjectMediaPlayback();
-
-    if (open) {
-      history.replaceState(null, "", `#${projectId}`);
-    }
+  function projectUrl(id) {
+    return `./project.html?project=${encodeURIComponent(id)}`;
   }
 
   function openProjectFromHash() {
-    if (!location.hash) return;
-    const id = decodeURIComponent(location.hash.slice(1));
-    if (!id) return;
+    const project = state.projects.find(({ id }) => location.hash === `#${encodeURIComponent(id)}`);
+    if (project) location.replace(projectUrl(project.id));
+  }
 
-    const hasProject = state.projects.some((project) => project.id === id);
-    if (!hasProject) return;
+  async function initProjectPage() {
+    const content = document.getElementById("project-content");
+    const id = new URLSearchParams(location.search).get("project");
 
-    setProjectOpen(id, true);
-    const card = document.getElementById(`card-${id}`);
-    if (card) {
-      card.scrollIntoView({ behavior: "smooth", block: "start" });
+    try {
+      const data = await loadProjectsData();
+      const project = data.projects.find((item) => item.id === id);
+      if (!project) {
+        content.innerHTML = "<h1>Project not found</h1><p>Browse the project library to find a case study.</p>";
+        return;
+      }
+      document.title = `${project.title} | Genevieve Goldberg`;
+      content.innerHTML = `
+        <header class="project-reading-header">
+          <p class="eyebrow">${escapeHtml(project.date || "Case study")}</p>
+          <h1>${escapeHtml(project.title)}</h1>
+          <p>${escapeHtml(project.summary)}</p>
+        </header>
+        <div class="project-reading-body">${projectDetails(project)}</div>
+      `;
+    } catch {
+      content.innerHTML = "<h1>Project unavailable</h1><p>Please refresh the page to try again.</p>";
     }
   }
 
@@ -524,16 +483,6 @@
     });
 
     document.addEventListener("click", (event) => {
-      const toggle = event.target.closest(".project-toggle");
-      if (toggle) {
-        const projectId = toggle.dataset.projectId;
-        if (!projectId) return;
-
-        const open = toggle.getAttribute("aria-expanded") !== "true";
-        setProjectOpen(projectId, open);
-        return;
-      }
-
       const copyButton = event.target.closest(".copy-prompt");
       if (copyButton) {
         const promptId = copyButton.dataset.promptId;
@@ -569,6 +518,8 @@
     initMotion();
     if (document.body.dataset.page === "case-studies") {
       initCaseStudiesPage();
+    } else if (document.body.dataset.page === "project") {
+      initProjectPage();
     }
   });
 })();
