@@ -1,7 +1,7 @@
-@import url("https://fonts.googleapis.com/css2?family=Courgette&family=Patrick+Hand&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Beth+Ellen&family=Patrick+Hand&display=swap");
 
 :root {
-  --display-font: "Beth Allen", "Courgette", Georgia, serif;
+  --display-font: "Beth Ellen", Georgia, serif;
   --handwriting: "KG Primary Penmanship", "Patrick Hand", sans-serif;
   --bg: #f5eedc;
   --surface: #fbf7eb;
@@ -266,7 +266,7 @@ h1 {
   color: var(--accent-deep);
   font-family: var(--display-font);
   font-weight: 400;
-  line-height: 1.18;
+  line-height: 1.55;
 }
 
 h2 {
