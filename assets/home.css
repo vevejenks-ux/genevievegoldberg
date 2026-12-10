@@ -42,6 +42,14 @@ h1 { font-size: clamp(4rem, 8.2vw, 8rem); letter-spacing: -.072em; line-height: 
 .button { display: inline-flex; gap: 1.7rem; align-items: center; text-decoration: none; background: var(--ink); color: var(--paper); padding: .8rem 1.2rem; margin-top: 1.5rem; }
 .portrait { position: relative; transform: rotate(2deg); border: clamp(8px, 1vw, 15px) solid var(--paper); box-shadow: -15px 14px 0 var(--linden); }
 .portrait img { display: block; width: 100%; aspect-ratio: 1/1.04; object-fit: cover; object-position: center 30%; }
+.wave-divider {
+  display: block;
+  width: 100%;
+  height: clamp(28px, 5vw, 72px);
+  background: var(--blush);
+  color: #5d593c;
+  margin-bottom: -1px;
+}
 .intro, footer { background: #5d593c; color: var(--paper); }
 .split, .experience-grid { display: grid; grid-template-columns: .9fr 1.2fr; gap: 8%; }
 .split, .section, .experience-grid, footer .wrap { padding-block: clamp(3.7rem, 7vw, 7rem); }
