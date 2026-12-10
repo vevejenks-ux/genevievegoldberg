@@ -8,107 +8,83 @@
       name="description"
       content="Charleston marketing coordinator building segmented email campaigns, automated follow-ups and performance reporting for healthcare and retail teams."
     />
-    <link rel="stylesheet" href="./assets/styles.css?v=experience-layout-2" />
+    <link rel="stylesheet" href="./assets/home.css" />
   </head>
-  <body data-page="home">
-    <a class="skip-link" href="#main-content">Skip to content</a>
-
-    <header class="site-header" id="top">
-      <nav class="container nav" aria-label="Main navigation">
-        <a href="./index.html" class="brand">Genevieve Goldberg</a>
-        <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
-        <ul id="primary-nav" class="nav-links">
-          <li><a href="./index.html" aria-current="page">Home</a></li>
-          <li><a href="./case-studies.html">Projects</a></li>
-          <li><a href="./contact.html">Contact</a></li>
-        </ul>
-      </nav>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap mast">
+      <a class="mark" href="./" aria-label="Genevieve Goldberg, home">G<span>g</span></a>
+      <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#experience">Experience</a><a href="./contact.html">Contact ↗</a></nav>
     </header>
-
-    <main id="main-content">
-      <section class="hero">
-        <div class="container hero-inner">
-          <div class="hero-shell">
-            <div class="hero-media-wrap">
-              <p class="hero-monogram" aria-hidden="true">GG</p>
-              <div class="hero-media">
-                <img
-                  src="./assets/img/profile.PNG"
-                  alt="Portrait of Genevieve Goldberg"
-                  loading="eager"
-                  onerror="this.onerror=null;this.src='./assets/img/placeholder.svg';"
-                />
-              </div>
-            </div>
-
-            <div class="hero-content">
-              <p class="eyebrow">Charleston, SC · Open to remote and hybrid roles</p>
-              <h1>Genevieve Goldberg</h1>
-              <p class="hero-role">Email marketing, automation &amp; analytics</p>
-              <p class="hero-sub">
-                I’m a marketing coordinator who builds email campaigns and follows what people do next. At Baptist Health, that means looking beyond the click to application activity. At Aurelia Demark, it means matching the right piece to the customer and the occasion.
-              </p>
-              <div class="cta-row">
-                <a class="btn btn-primary" href="./case-studies.html">Explore my work</a>
-                <a class="btn btn-secondary" href="./assets/Genevieve_Goldberg_Resume.pdf" download>Download résumé (PDF)</a>
-              </div>
-            </div>
+    <main id="main">
+      <section class="cover">
+        <div class="wrap cover-grid">
+          <div class="cover-copy">
+            <p class="label">Marketing portfolio · Charleston, SC</p>
+            <h1>Genevieve<br><em>Goldberg</em></h1>
+            <p class="specialty">Email marketing, automation &amp; analytics</p>
+            <a class="button" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
           </div>
+          <figure class="portrait"><img src="./assets/img/profile.PNG" alt="Genevieve Goldberg" fetchpriority="high"></figure>
         </div>
       </section>
-
-      <section class="section">
-        <div class="container">
-          <div class="card timeline" data-timeline>
-            <div class="timeline-story-intro" id="experience">
-              <h2>Experience</h2>
-              <p>Select a role to read about my work.</p>
-            </div>
-            <div class="timeline-visual">
-              <div class="timeline-track" role="tablist" aria-label="Career timeline milestones">
-              <button class="timeline-step is-active" id="role-0" role="tab" aria-selected="true" aria-controls="experience-0" data-timeline-target="experience-0" data-step-index="0" tabindex="0" type="button"><span class="timeline-step-kicker">Oct 2026–present</span><span class="timeline-step-label">Baptist Health</span></button>
-              <button class="timeline-step" id="role-1" role="tab" aria-selected="false" aria-controls="experience-1" data-timeline-target="experience-1" data-step-index="1" tabindex="-1" type="button"><span class="timeline-step-kicker">June 2026–present</span><span class="timeline-step-label">Aurelia Demark</span></button>
-              <button class="timeline-step" id="role-2" role="tab" aria-selected="false" aria-controls="experience-2" data-timeline-target="experience-2" data-step-index="2" tabindex="-1" type="button"><span class="timeline-step-kicker">May 2025–Apr 2026</span><span class="timeline-step-label">Adapt Forward</span></button>
-              <button class="timeline-step" id="role-3" role="tab" aria-selected="false" aria-controls="experience-3" data-timeline-target="experience-3" data-step-index="3" tabindex="-1" type="button"><span class="timeline-step-kicker">Oct 2024–present</span><span class="timeline-step-label">Dana Yurglich Styling</span></button>
-              <button class="timeline-step" id="role-4" role="tab" aria-selected="false" aria-controls="experience-4" data-timeline-target="experience-4" data-step-index="4" tabindex="-1" type="button"><span class="timeline-step-kicker">June 2022–May 2023</span><span class="timeline-step-label">Envie Boutique</span></button>
-              <button class="timeline-step" id="role-5" role="tab" aria-selected="false" aria-controls="experience-5" data-timeline-target="experience-5" data-step-index="5" tabindex="-1" type="button"><span class="timeline-step-kicker">May 2026</span><span class="timeline-step-label">Education</span></button>
-            </div>
-            </div>
-
-            <div class="timeline-panels">
-              <section class="timeline-panel is-active" id="experience-0" role="tabpanel" aria-labelledby="role-0"><article class="timeline-text-card"><h3>Recruitment Marketing Coordinator · Full-time contract</h3><p>I build email campaigns for open roles and hiring events. In Phenom, I choose the audience, write the message and set up what happens after someone signs up. I use opens, clicks and application activity to decide what to change in the next send.</p><a href="./case-studies.html#baptist-health-email">Read the email campaign example</a></article></section>
-              <section class="timeline-panel" id="experience-1" role="tabpanel" aria-labelledby="role-1" hidden><article class="timeline-text-card"><h3>Brand Coordinator, then Marketing Contractor</h3><p>I started as Brand Coordinator in June and continued as a contractor in October. I write product stories, build segmented email campaigns and plan promotions around stock and engraving deadlines. I also built reporting that lets the founder review Shopify, website and social results together.</p><a href="./case-studies.html#aurelia-demark-campaigns">Explore the jewelry campaign</a></article></section>
-              <section class="timeline-panel" id="experience-2" role="tabpanel" aria-labelledby="role-2" hidden><article class="timeline-text-card"><h3>Marketing Specialist</h3><p>I built a dashboard that brought LinkedIn engagement, clicks and website traffic into one view. I used it to plan content and built custom GPTs to help turn exports into weekly reporting briefs.</p><a href="./case-studies.html#adapt-forward-dashboard">See the dashboard</a></article></section>
-              <section class="timeline-panel" id="experience-3" role="tabpanel" aria-labelledby="role-3" hidden><article class="timeline-text-card"><h3>Assistant Fashion Stylist &amp; Social Media and Website Coordinator</h3><p>On set, I help style editorial and commercial shoots. Between shoots, I edit reels, schedule Instagram and Facebook content in Buffer and curate images for Dana’s ongoing Squarespace redesign.</p><a href="./case-studies.html#digital-portfolio-optimization-dana-yurglich">Preview the redesign</a></article></section>
-              <section class="timeline-panel" id="experience-4" role="tabpanel" aria-labelledby="role-4" hidden><article class="timeline-text-card"><h3>Founder</h3><p>Running my own shop meant choosing clothing at market, photographing it, pricing it and meeting the customer who bought it. That experience still shapes how I write about a product and decide what to promote.</p><a href="./case-studies.html#founder-operator-envie-boutique">See the boutique</a></article></section>
-              <section class="timeline-panel" id="experience-5" role="tabpanel" aria-labelledby="role-5" hidden><article class="timeline-text-card"><h3>B.S. in Marketing · Palm Beach Atlantic University</h3><p>I graduated in May 2026. I also earned a Google Analytics certificate through Google Skillshop in September 2025 and apply that training to acquisition and campaign reporting.</p><a href="./case-studies.html#google-analytics-certification-google-skillshop">View the credential details</a></article></section>
-            </div>
-          </div>
+      <section class="intro">
+        <div class="wrap split">
+          <h2>Beyond<br> the <em>click.</em></h2>
+          <div><p>I’m a marketing coordinator who builds email campaigns and follows what people do next. At Baptist Health, I track the path from email to application. At Aurelia Demark, I match the right piece of jewelry to the customer and the occasion.</p>
+          <a href="./assets/Genevieve_Goldberg_Resume.pdf" download>Download my résumé (PDF) ↓</a></div>
         </div>
       </section>
-
-      <section class="section section-muted">
-        <div class="container">
-          <div class="section-head">
-            <h2>How I work</h2>
-            <p>I like the point where a creative decision meets a practical one. Can the studio engrave the piece in time? Did the email help someone take the next step? What does the team need to see every month? Those questions shape the copy I write, the audiences I choose and the reports I build.</p>
-            <a href="./contact.html">Get in touch</a>
-          </div>
+      <section class="wrap section" id="work">
+        <div class="section-head"><h2>Selected <em>work</em></h2><a href="./case-studies.html">All projects →</a></div>
+        <div class="projects">
+          <a class="project" href="./case-studies.html#baptist-health-email">
+            <div class="art campaign" aria-hidden="true"><div class="envelope"></div></div>
+            <small>Recruitment marketing</small><h3>Baptist Health ↗</h3><p>Email campaigns and follow-ups for open roles and hiring events.</p>
+          </a>
+          <a class="project" href="./case-studies.html#digital-portfolio-optimization-dana-yurglich">
+            <div class="art studio"><img src="./assets/img/GenevieveandDana.png" alt="Genevieve and Dana together at an event" loading="lazy"></div>
+            <small>Creative &amp; social</small><h3>Dana Yurglich Styling ↗</h3><p>From styling shoots to editing reels and curating a digital portfolio.</p>
+          </a>
+          <a class="project" href="./case-studies.html#adapt-forward-dashboard">
+            <div class="art report"><img src="./assets/img/linkedinpostperformance.png" alt="LinkedIn post performance reporting interface" loading="lazy"></div>
+            <small>Analytics &amp; reporting</small><h3>Adapt Forward ↗</h3><p>A dashboard connecting LinkedIn engagement, clicks and website traffic.</p>
+          </a>
         </div>
       </section>
+      <section class="experience" id="experience"><div class="wrap experience-grid">
+        <div><h2>Experience</h2><p>Select a role to read about my work.</p></div>
+        <div class="roles">
+        <details open>
+          <summary><strong>Baptist Health</strong><span>Oct 2026–present</span></summary>
+          <div class="role"><h3>Recruitment Marketing Coordinator · Full-time contract</h3><p>I build email campaigns for open roles and hiring events. In Phenom, I choose the audience, write the message and set up what happens after someone signs up. I use opens, clicks and application activity to decide what to change in the next send.</p><a href="./case-studies.html#baptist-health-email">Read the email campaign example</a></div>
+        </details>
+        <details>
+          <summary><strong>Aurelia Demark</strong><span>June 2026–present</span></summary>
+          <div class="role"><h3>Brand Coordinator, then Marketing Contractor</h3><p>I started as Brand Coordinator in June and continued as a contractor in October. I write product stories, build segmented email campaigns and plan promotions around stock and engraving deadlines. I also built reporting that lets the founder review Shopify, website and social results together.</p><a href="./case-studies.html#aurelia-demark-campaigns">Explore the jewelry campaign</a></div>
+        </details>
+        <details>
+          <summary><strong>Adapt Forward</strong><span>May 2025–Apr 2026</span></summary>
+          <div class="role"><h3>Marketing Specialist</h3><p>I built a dashboard that brought LinkedIn engagement, clicks and website traffic into one view. I used it to plan content and built custom GPTs to help turn exports into weekly reporting briefs.</p><a href="./case-studies.html#adapt-forward-dashboard">See the dashboard</a></div>
+        </details>
+        <details>
+          <summary><strong>Dana Yurglich Styling</strong><span>Oct 2024–present</span></summary>
+          <div class="role"><h3>Assistant Fashion Stylist &amp; Social Media and Website Coordinator</h3><p>On set, I help style editorial and commercial shoots. Between shoots, I edit reels, schedule Instagram and Facebook content in Buffer and curate images for Dana’s ongoing Squarespace redesign.</p><a href="./case-studies.html#digital-portfolio-optimization-dana-yurglich">Preview the redesign</a></div>
+        </details>
+        <details>
+          <summary><strong>Envie Boutique</strong><span>June 2022–May 2023</span></summary>
+          <div class="role"><h3>Founder</h3><p>Running my own shop meant choosing clothing at market, photographing it, pricing it and meeting the customer who bought it. That experience still shapes how I write about a product and decide what to promote.</p><a href="./case-studies.html#founder-operator-envie-boutique">See the boutique</a></div>
+        </details>
+        <details>
+          <summary><strong>Education</strong><span>May 2026</span></summary>
+          <div class="role"><h3>B.S. in Marketing · Palm Beach Atlantic University</h3><p>I graduated in May 2026. I also earned a Google Analytics certificate through Google Skillshop in September 2025 and apply that training to acquisition and campaign reporting.</p><a href="./case-studies.html#google-analytics-certification-google-skillshop">View the credential details</a></div>
+        </details>
+        </div>
+      </div></section>
     </main>
-
-    <footer class="site-footer" id="contact">
-      <div class="container footer-inner">
-        <p>Genevieve Goldberg · Charleston, SC</p>
-        <div class="footer-links">
-          <a href="https://www.linkedin.com/in/genevieve-jenks-b0386832b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="mailto:veve.jenks@gmail.com" target="_blank" rel="noopener noreferrer">veve.jenks@gmail.com</a>
-        </div>
-      </div>
-    </footer>
-
-    <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
-    <script src="./assets/app.js?v=20261210"></script>
+    <footer><div class="wrap"><p class="label">Charleston, SC · Open to remote and hybrid roles</p>
+      <h2>Get in <em>touch.</em></h2>
+      <div class="foot-links"><a href="mailto:veve.jenks@gmail.com">veve.jenks@gmail.com ↗</a><a href="https://www.linkedin.com/in/genevieve-jenks-b0386832b/">LinkedIn ↗</a><a href="./contact.html">Contact page →</a></div>
+    </div></footer>
   </body>
 </html>
