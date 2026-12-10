@@ -8,18 +8,27 @@
   --serif: "Fraunces", Georgia, serif;
 }
 * { box-sizing: border-box; }
+html { scroll-padding-top: 5.5rem; }
 body { margin: 0; color: var(--ink); background: var(--paper); font: 400 1rem/1.6 "DM Sans", Arial, sans-serif; }
 a { color: inherit; text-underline-offset: .25em; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid #29291d; outline-offset: 4px; }
-.skip { position: absolute; top: -5rem; background: white; padding: .5rem; z-index: 5; }
+.skip { position: fixed; top: -5rem; background: white; padding: .5rem; z-index: 5; }
 .skip:focus { top: 0; }
 .wrap { width: min(1200px, 88%); margin-inline: auto; }
 h1, h2, h3, p, figure { margin: 0; }
 h1, h2, h3, .mark { font-family: var(--serif); font-weight: 500; }
 h2 { font-size: clamp(2.6rem, 5.6vw, 5rem); line-height: 1.02; letter-spacing: -.055em; }
 .mast, nav, .foot-links, .section-head { display: flex; align-items: center; justify-content: space-between; }
-.mast { min-height: 76px; }
+.mast {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  width: 100%;
+  min-height: 76px;
+  padding-inline: max(6%, calc((100% - 1200px) / 2));
+  background: var(--paper);
+}
 .mark { font-size: 2.65rem; letter-spacing: -.14em; line-height: 1; text-decoration: none; padding-right: .15em; }
 .mark span { font-style: italic; }
 nav, .foot-links { gap: clamp(1rem, 3vw, 3rem); }
@@ -70,7 +79,7 @@ footer h2 { margin: .3em 0 .45em; font-size: clamp(3.6rem, 8vw, 7.5rem); }
 @media (max-width: 720px) {
   .wrap { width: 89%; }
   .cover-grid, .split, .experience-grid, .projects { grid-template-columns: 1fr; gap: 2rem; }
-  .mast { min-height: 62px; }
+  .mast { min-height: 62px; padding-inline: 5.5%; }
   .portrait { width: 72%; max-width: 340px; justify-self: end; }
   .cover-grid { padding-block: 2.5rem; }
   h1 { font-size: clamp(3.6rem, 13vw, 6rem); }
