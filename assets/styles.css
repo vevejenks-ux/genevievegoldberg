@@ -1,8 +1,8 @@
-@import url("https://fonts.googleapis.com/css2?family=DynaPuff:wght@500&family=Over+the+Rainbow&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Courgette&family=Patrick+Hand&display=swap");
 
 :root {
-  --display-font: "More Sugar", "DynaPuff", system-ui, sans-serif;
-  --handwriting: "Over the Rainbow", cursive;
+  --display-font: "Beth Allen", "Courgette", Georgia, serif;
+  --handwriting: "KG Primary Penmanship", "Patrick Hand", sans-serif;
   --bg: #f5eedc;
   --surface: #fbf7eb;
   --surface-muted: #cdd1ab;
@@ -239,6 +239,7 @@ main {
 }
 
 .eyebrow {
+  font-family: var(--handwriting);
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--accent);
@@ -254,13 +255,18 @@ h3 {
   margin-top: 0;
 }
 
+h3 {
+  font-family: var(--display-font);
+  font-weight: 400;
+}
+
 h1 {
   font-size: clamp(2rem, 5vw, 3.2rem);
   margin-bottom: 0.8rem;
   color: var(--accent-deep);
   font-family: var(--display-font);
   font-weight: 400;
-  line-height: 0.98;
+  line-height: 1.18;
 }
 
 h2 {
