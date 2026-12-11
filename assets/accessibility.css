@@ -1,0 +1,24 @@
+/* Shared keyboard, motion, and navigation defaults. */
+html { scroll-padding-top: 5.5rem; }
+:is(a, button, input, summary, video):focus-visible {
+  outline: 3px solid #29291d;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px #faf6eb;
+}
+a.skip-link:focus-visible, a.skip:focus-visible {
+  position: fixed;
+  inset: .5rem auto auto .5rem;
+  z-index: 1000;
+  background: #faf6eb;
+  color: #29291d;
+}
+nav a, .chip, .menu-toggle { min-height: 24px; }
+footer a { overflow-wrap: anywhere; }
+.project-reading-body video { max-width: 100%; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
