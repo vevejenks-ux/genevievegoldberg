@@ -22,19 +22,11 @@
       });
     }
 
-    document.addEventListener("click", (event) => {
-      const anchor = event.target.closest('a[href^="#"]');
-      if (!anchor) return;
-
-      const href = anchor.getAttribute("href");
-      if (!href || href === "#") return;
-
-      const target = document.querySelector(href);
-      if (!target) return;
-
-      event.preventDefault();
-      target.scrollIntoView({ behavior: "smooth", block: "start" });
-      history.replaceState(null, "", href);
+    document.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape" || !DOM.navLinks?.classList.contains("is-open")) return;
+      DOM.navLinks.classList.remove("is-open");
+      DOM.menuToggle.setAttribute("aria-expanded", "false");
+      DOM.menuToggle.focus();
     });
   }
 
