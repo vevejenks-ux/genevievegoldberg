@@ -63,6 +63,9 @@ h1 { font-size: clamp(4rem, 8.2vw, 8rem); letter-spacing: -.072em; line-height: 
 .split { align-items: center; }
 .split p { font-size: clamp(1.1rem, 1.7vw, 1.45rem); line-height: 1.55; margin-bottom: 1.15rem; }
 .section-head { gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap; }
+.intro .split { padding-block: clamp(2rem, 3.5vw, 3.5rem); }
+.intro h2 { font-size: clamp(2rem, 3.4vw, 3rem); }
+.intro p { font-size: clamp(1rem, 1.25vw, 1.125rem); line-height: 1.5; margin: 0; }
 .work-categories {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -111,6 +114,6 @@ footer h2 { margin: .3em 0 .45em; font-size: clamp(3.6rem, 8vw, 7.5rem); }
   .portrait { width: min(76%, 285px); }
   .cover-grid { padding-block: 2.5rem; }
   h1 { font-size: clamp(3.6rem, 13vw, 6rem); }
-  .intro br { display: none; }
+  .intro .split { gap: 1rem; }
   summary { gap: .55rem; }
 }
