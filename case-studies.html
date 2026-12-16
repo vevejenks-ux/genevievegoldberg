@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Marketing Projects | Genevieve Goldberg</title>
+    <title>Marketing Projects &amp; AI Workflows | Genevieve Goldberg</title>
     <meta
       name="description"
-      content="Explore Genevieve Goldberg’s email campaigns, e-commerce work, marketing dashboards and content projects for Baptist Health, Aurelia Demark and Adapt Forward."
+      content="Explore selected projects in marketing strategy, AI-assisted reporting, email campaigns, social media, advertising and digital experience."
     />
     <link rel="stylesheet" href="./assets/styles.css?v=6811117" />
     <link rel="stylesheet" href="./assets/interior.css?v=projects-brand-2" />
@@ -22,33 +22,25 @@
         <ul id="primary-nav" class="nav-links">
           <li><a href="./index.html">Home</a></li>
           <li><a href="./case-studies.html" aria-current="page">Work</a></li>
+          <li><a href="./index.html#experience">Experience</a></li>
           <li><a href="./contact.html">Contact</a></li>
         </ul>
       </nav>
     </header>
 
-    <main id="main-content" tabindex="-1">
+    <main tabindex="-1" id="main-content">
       <section class="section page-intro">
         <div class="container">
           <p class="eyebrow">Selected work</p>
-          <h1>Marketing <em>projects</em></h1>
-          <p>See how I build campaigns, make sense of performance, and turn what I learn into the next marketing decision.</p>
+          <h1>From marketing challenges to practical solutions.</h1>
+          <p>Explore how I bring strategy, creative execution, analytics and AI together to solve real marketing problems. Each project highlights the business need, my contribution and the decisions behind the work.</p>
           <div class="work-spotlight" aria-label="Featured case studies">
-            <a href="./project.html?project=baptist-health-email">
-              <span class="eyebrow">Recruitment email</span>
-              <strong>Baptist Health</strong>
-              <span>Use campaign results to write the next email.</span>
-            </a>
-            <a href="./project.html?project=aurelia-demark-campaigns">
-              <span class="eyebrow">E-commerce campaigns</span>
-              <strong>Aurelia Demark</strong>
-              <span>Plan a holiday promotion around a real fulfillment deadline.</span>
-            </a>
-            <a href="./project.html?project=adapt-forward-dashboard">
-              <span class="eyebrow">Analytics &amp; reporting</span>
-              <strong>Adapt Forward</strong>
-              <span>Bring channel metrics together to decide what to post next.</span>
-            </a>
+            <a href="./project.html?project=aurelia-demark-claude-reporting"><span class="eyebrow">AI-enabled reporting</span><strong>Aurelia Demark</strong><span>Turning social media data into actionable marketing insights with a custom Claude workflow.</span></a>
+            <a href="./project.html?project=aurelia-demark-campaigns"><span class="eyebrow">E-commerce campaign strategy</span><strong>Aurelia Demark</strong><span>Connecting customer segmentation, product storytelling and holiday fulfillment deadlines.</span></a>
+            <a href="./project.html?project=baptist-health-email"><span class="eyebrow">Campaign optimization</span><strong>Baptist Health</strong><span>Using audience segmentation, automated follow-ups and campaign performance to inform future communications.</span></a>
+            <a href="./project.html?project=adapt-forward-dashboard"><span class="eyebrow">Marketing analytics</span><strong>Adapt Forward</strong><span>Connecting LinkedIn and website performance through a centralized reporting dashboard.</span></a>
+            <a href="./project.html?project=digital-portfolio-optimization-dana-yurglich"><span class="eyebrow">Creative &amp; digital experience</span><strong>Dana Yurglich</strong><span>Translating a visual brand into social content and a curated online portfolio.</span></a>
+            <a href="./project.html?project=founder-operator-envie-boutique"><span class="eyebrow">Entrepreneurship</span><strong>Envie Boutique</strong><span>Building an e-commerce brand from the ground up, from the storefront to the content strategy.</span></a>
           </div>
         </div>
       </section>
@@ -63,25 +55,27 @@
               id="project-search"
               class="search-input"
               type="search"
-              placeholder="Search by client, skill or tool"
+              placeholder="Search by industry, skill or platform"
               autocomplete="off"
             />
             <div class="chip-group" role="group" aria-label="Filter projects by category">
-              <button class="chip" aria-pressed="false" data-filter="Email" type="button">Email</button>
-              <button class="chip" aria-pressed="false" data-filter="AI" type="button">AI</button>
+              <button class="chip" aria-pressed="false" data-filter="AI &amp; Automation" type="button">AI &amp; Automation</button>
               <button class="chip" aria-pressed="false" data-filter="Analytics" type="button">Analytics</button>
-              <button class="chip" aria-pressed="false" data-filter="Automation" type="button">Automation</button>
+              <button class="chip" aria-pressed="false" data-filter="Email" type="button">Email</button>
+              <button class="chip" aria-pressed="false" data-filter="Social Media" type="button">Social Media</button>
+              <button class="chip" aria-pressed="false" data-filter="Paid Media" type="button">Paid Media</button>
+              <button class="chip" aria-pressed="false" data-filter="Website" type="button">Website</button>
               <button class="chip" aria-pressed="false" data-filter="Strategy" type="button">Strategy</button>
-              <button class="chip" aria-pressed="false" data-filter="Content Ops" type="button">Content Ops</button>
             </div>
           </div>
 
           <div id="results-meta" class="results-meta" aria-live="polite"></div>
           <div id="projects-grid" class="project-grid" aria-live="polite"></div>
-          <p id="empty-state" class="empty-state" hidden>No matching projects. Try a different keyword or turn off a filter.</p>
+          <p id="empty-state" class="empty-state" hidden>No projects match your search. Try another keyword or reset your filters.</p>
         </div>
       </section>
 
+      <section class="section container"><p>Interested in how I could apply this approach to your team? <a href="./contact.html">Let’s connect.</a></p></section>
     </main>
 
     <footer class="site-footer" id="contact">
@@ -95,6 +89,6 @@
     </footer>
 
     <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
-    <script src="./assets/app.js?v=accessibility-1"></script>
+    <script src="./assets/app.js?v=december-copy"></script>
   </body>
 </html>

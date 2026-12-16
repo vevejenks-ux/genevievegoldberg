@@ -38,7 +38,8 @@ nav a:hover { text-decoration: underline; }
 .cover-grid { display: grid; grid-template-columns: 1.25fr 1fr; align-items: center; gap: 4%; padding-block: clamp(3.5rem, 7vw, 7rem); }
 .label, .project small { text-transform: uppercase; letter-spacing: .14em; font-size: .75rem; font-weight: 700; }
 h1 { font-size: clamp(4rem, 8.2vw, 8rem); letter-spacing: -.072em; line-height: .95; margin: .27em 0; }
-.specialty { font-size: clamp(1.03rem, 1.6vw, 1.4rem); }
+.specialty { font: 500 clamp(1.6rem, 3vw, 2.8rem)/1.12 var(--serif); margin: .65em 0 .4em; }
+.resume-link { display: inline-block; padding: .8rem; }
 .button { display: inline-flex; gap: 1.7rem; align-items: center; text-decoration: none; background: var(--ink); color: var(--paper); padding: .8rem 1.2rem; margin-top: 1.5rem; }
 .portrait {
   width: min(100%, 365px);

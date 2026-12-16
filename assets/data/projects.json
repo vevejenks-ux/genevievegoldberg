@@ -1,72 +1,88 @@
 {
   "projects": [
     {
-      "id": "baptist-health-email",
-      "title": "Writing the next email from the last campaign’s results",
-      "date": "Baptist Health South Florida · October 2026–present",
-      "summary": "I build hiring-event and open-role campaigns in Phenom, from audience selection through follow-up and performance review.",
+      "id": "aurelia-demark-claude-reporting",
+      "title": "Aurelia Demark | Turning social data into actionable insights",
+      "summary": "Turning social media data into actionable marketing insights with a custom Claude workflow.",
       "tags": [
-        "Email",
-        "Automation",
-        "Analytics"
+        "AI & Automation",
+        "Analytics",
+        "Social Media"
       ],
       "tools": [
-        "Phenom",
-        "LinkedIn Ads"
+        "Claude",
+        "Social media performance exports"
       ],
-      "problem": "Someone who just signed up for a newsletter has a different reason for hearing from us than someone who registered for a specific role.",
-      "built": "I select audiences by location and prior activity from a database of about two million contacts. I write campaign copy and build automated follow-ups for newsletter sign-ups and role registrations.",
+      "problem": "Performance data across social channels can be time-consuming to organize and difficult to compare consistently. The goal was to create a repeatable process that made the data easier to interpret.",
+      "built": "I designed a workflow that accepts performance exports, organizes key metrics, identifies changes across reporting periods and generates recommendations based on observed trends. I structured the output so it could be reviewed consistently and used to inform future content strategy.",
       "impact": [
-        "I reviewed October opens, clicks and application activity, then revised subject lines, graphics and copy for subsequent sends.",
-        "I also refine career-site chatbot answers so candidates get accurate information in the same voice."
-      ]
+        "A reusable AI-assisted reporting process that brings performance trends and recommended next steps into one report. It demonstrates how I translate a recurring business need into a practical workflow, while keeping human judgment central to interpreting the findings."
+      ],
+      "industry": "luxury jewelry retail",
+      "overview": "I created a custom Claude skill to consolidate social media performance data into a structured report that highlights growth, declines and opportunities for improvement."
     },
     {
       "id": "aurelia-demark-campaigns",
-      "title": "Planning a jewelry launch around the engraving deadline",
-      "date": "Aurelia Demark Fine Jewelry · 2026",
-      "summary": "I plan email and social content around what the studio can make, personalize and deliver in time for a gift.",
+      "title": "Aurelia Demark | A holiday campaign built around personalization",
+      "summary": "Connecting customer segmentation, product storytelling and holiday fulfillment deadlines.",
       "tags": [
+        "E-commerce",
         "Email",
-        "Strategy",
-        "Analytics",
-        "Content Ops"
+        "Social Media",
+        "Strategy"
       ],
       "tools": [
-        "Klaviyo",
         "Mailchimp",
+        "Klaviyo",
         "Shopify",
         "Google Analytics"
       ],
-      "problem": "A personalized pendant has two deadlines that matter to a customer: the day they want to give it and the day the engraver needs the order.",
-      "built": "I shaped holiday messaging around the hand-engraving cutoff, wrote about the pieces customers could personalize and adapted product copy for email, social and the website. For email campaigns, I use purchase history, interests and location to select audiences.",
+      "problem": "Personalized jewelry requires customers to understand both the product and the ordering deadlines, particularly during the holiday gifting season.",
+      "built": "I developed campaign messaging around hand-engraving deadlines, highlighting eligible pieces and personalization options across email, social and website content. I used customer purchase history, interests and location to inform targeted email communications and drew on Shopify and Google Analytics data for planning.",
       "impact": [
-        "Customers could see which pieces qualified for engraving and when to place an order.",
-        "I built monthly and quarterly reporting that brought store, website and social performance into one view for the founder."
-      ]
+        "Coordinated messaging that connected product storytelling with practical ordering information across customer touchpoints."
+      ],
+      "industry": "luxury jewelry retail"
+    },
+    {
+      "id": "baptist-health-email",
+      "title": "Baptist Health | Turning campaign performance into next steps",
+      "summary": "Using audience segmentation, automated follow-ups and campaign performance to inform future communications.",
+      "tags": [
+        "Email",
+        "Automation",
+        "Analytics",
+        "Paid Media"
+      ],
+      "tools": [
+        "Phenom",
+        "LinkedIn"
+      ],
+      "problem": "A large audience requires relevant communications and a follow-up approach that reflects different levels of interest and engagement.",
+      "built": "I developed targeted email campaigns and automated follow-up sequences, using segmentation to tailor communications. I reviewed email and LinkedIn performance to identify opportunities for future messaging and campaign strategy.",
+      "impact": [
+        "Targeted campaigns, automated communication sequences and performance analysis that supported an iterative approach to marketing. This experience strengthened my ability to connect audience behavior with messaging decisions."
+      ],
+      "industry": "healthcare"
     },
     {
       "id": "adapt-forward-dashboard",
-      "date": "February 2026",
-      "title": "What should Adapt Forward post next?",
-      "summary": "I brought LinkedIn and website reporting into one dashboard so the team could use last week’s performance to plan the next week’s content.",
+      "title": "Adapt Forward | Connecting marketing data to content decisions",
+      "summary": "Connecting LinkedIn and website performance through a centralized reporting dashboard.",
       "tags": [
         "Analytics",
-        "Automation",
-        "B2B"
+        "Strategy",
+        "AI"
       ],
       "tools": [
-        "Claude/Claude Code",
-        "Codex",
-        "spreadsheets",
         "LinkedIn analytics",
-        "website analytics"
+        "Website analytics",
+        "Customized GPTs"
       ],
-      "problem": "LinkedIn exports and website reports made it hard to see which posts earned attention and which prompted a click.",
-      "built": "I built a dashboard with weekly trends, post-level results and a recommendations view. I used it to compare impressions, engagement and clicks as I planned content.",
+      "problem": "Channel metrics were useful individually, but a consolidated view could make it easier to evaluate engagement and traffic together.",
+      "built": "I developed a marketing analytics dashboard to monitor LinkedIn engagement, clicks and website traffic. I also built customized GPTs to streamline recurring analysis and reporting, and used campaign performance to inform content planning.",
       "impact": [
-        "Leadership could review both channels in one place.",
-        "The post-level view made it possible to compare individual posts with the broader trend."
+        "A centralized view of marketing performance and a repeatable analytical workflow that supported more informed content decisions."
       ],
       "screenshots": [
         "./assets/img/linkedinhomepage.png",
@@ -74,45 +90,70 @@
         "./assets/img/linkedinrecomendations.png"
       ],
       "loomUrl": "",
-      "screenshotHeading": "Dashboard views"
+      "industry": "cybersecurity"
     },
     {
       "id": "digital-portfolio-optimization-dana-yurglich",
-      "date": "Dana Yurglich Styling · In progress",
-      "title": "Editing a stylist’s portfolio",
-      "summary": "I’m working through thousands of images with Dana Yurglich to turn an editorial archive into a Squarespace portfolio.",
+      "title": "Dana Yurglich | Building a cohesive digital portfolio",
+      "summary": "Translating a visual brand into social content and a curated online portfolio.",
       "tags": [
-        "Content Ops",
-        "Strategy",
-        "Web"
+        "Social Media",
+        "Website",
+        "Creative"
       ],
       "tools": [
         "Squarespace",
-        "Image compression workflows",
-        "SEO copywriting",
-        "Content architecture planning",
-        "Mobile UX optimization"
+        "Buffer",
+        "Instagram",
+        "Facebook"
       ],
-      "problem": "A prospective client needs to find relevant styling work without paging through years of shoots.",
-      "built": "I’m selecting images by project, grouping editorial and runway work, rewriting page copy and resizing photography for smaller screens.",
+      "problem": "A visual portfolio needs to reflect a stylist’s creative identity while making it easy for prospective clients to explore the work.",
+      "built": "I supported the Squarespace portfolio redesign by organizing and curating editorial imagery. I also created reels and carousels for social platforms and coordinated publishing through Buffer.",
       "impact": [
-        "The previews show how the new project groupings are taking shape.",
-        "Image preparation and mobile layout review are ongoing."
+        "A coordinated visual presentation across website and social channels, with content that reflects the stylist’s aesthetic."
       ],
-      "screenshotHeading": "Redesign in progress",
+      "screenshotHeading": "Sneak Peek:",
       "screenshots": [
         "./assets/img/danasneakpeek1.png",
         "./assets/img/danasneakpeek2.png"
       ],
       "siteUrl": "https://www.danayurglich.com/",
       "siteLabel": "View Current Site",
-      "loomUrl": ""
+      "loomUrl": "",
+      "industry": "fashion styling"
+    },
+    {
+      "id": "founder-operator-envie-boutique",
+      "title": "Envie Boutique | Building a brand from the ground up",
+      "summary": "Building an e-commerce brand from the ground up, from the storefront to the content strategy.",
+      "tags": [
+        "Entrepreneurship",
+        "E-commerce",
+        "Social Media"
+      ],
+      "tools": [
+        "Wix",
+        "Social platforms"
+      ],
+      "problem": "Launching a small clothing business required creating a brand, establishing a digital storefront and reaching customers with limited resources.",
+      "built": "I independently built and managed the Wix storefront, developed product listings and website content, created a cross-platform social strategy and managed purchasing, inventory, merchandising and pop-up operations.",
+      "impact": [
+        "An operating online and pop-up boutique and firsthand experience connecting marketing, customer experience and business operations."
+      ],
+      "screenshots": [
+        "./assets/img/EnviePopup.png"
+      ],
+      "screenshotHeading": "Brand Example:",
+      "siteUrl": "https://www.instagram.com/shopenviestyle/",
+      "siteLabel": "View Instagram",
+      "loomUrl": "",
+      "industry": "fashion retail"
     },
     {
       "id": "social-media-strategy-content-development-dana-yurglich",
-      "date": "Dana Yurglich Styling · In progress",
+      "date": "October 2024–September 2026",
       "title": "From styling shoot to social post",
-      "summary": "I turn Dana Yurglich’s editorial and runway work into weekly Instagram and Facebook content.",
+      "summary": "I created reels and carousels for Instagram and Facebook and coordinated publishing through Buffer.",
       "tags": [
         "Content Ops",
         "Social"
@@ -193,36 +234,6 @@
       "screenshots": [
         "./assets/img/marketingexpertgpt.jpeg"
       ],
-      "loomUrl": ""
-    },
-    {
-      "id": "founder-operator-envie-boutique",
-      "date": "June 2022–May 2023",
-      "title": "Running Envie Boutique",
-      "summary": "I founded an online and pop-up clothing boutique and handled the buying, merchandising, promotion and bookkeeping.",
-      "tags": [
-        "Strategy",
-        "E-commerce"
-      ],
-      "tools": [
-        "Wix",
-        "Instagram",
-        "QuickBooks",
-        "Atlanta Apparel Market",
-        "COTERIE New York"
-      ],
-      "problem": "Every item I promoted was also an item I had chosen, bought and needed to sell.",
-      "built": "I sourced clothing at Atlanta Apparel Market and COTERIE New York, photographed collections, wrote Wix product listings and sold pieces in person at local pop-ups.",
-      "impact": [
-        "I managed inventory across the website and pop-ups.",
-        "I ran the shop’s Instagram and tracked sales and expenses in QuickBooks."
-      ],
-      "screenshots": [
-        "./assets/img/EnviePopup.png"
-      ],
-      "screenshotHeading": "At a pop-up",
-      "siteUrl": "https://www.instagram.com/shopenviestyle/",
-      "siteLabel": "View Instagram",
       "loomUrl": ""
     },
     {

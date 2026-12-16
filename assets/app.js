@@ -239,6 +239,7 @@
     const haystack = [
       project.title,
       project.summary,
+      project.industry,
       project.date,
       ...(project.tools || []),
       ...(project.tags || []),
@@ -250,7 +251,8 @@
 
     const filterPass =
       state.activeFilters.size === 0 ||
-      (project.tags || []).some((tag) => state.activeFilters.has(tag.toLowerCase()));
+      (project.tags || []).some((tag) => state.activeFilters.has(tag.toLowerCase()) ||
+        (state.activeFilters.has("ai & automation") && ["ai", "automation"].includes(tag.toLowerCase())));
 
     return searchPass && filterPass;
   }
@@ -331,13 +333,13 @@
         `
       : "";
     return `
-              <h2>The brief</h2>
+              <h2>Challenge</h2>
               <p>${escapeHtml(project.problem)}</p>
 
-              <h2>My work</h2>
+              <h2>My approach</h2>
               <p>${escapeHtml(project.built)}</p>
 
-              <h2>What came out of it</h2>
+              <h2>Deliverable &amp; value</h2>
               <ul>${impacts}</ul>
 
               ${screenshotBlock}
@@ -415,7 +417,9 @@
         <header class="project-reading-header">
           <p class="eyebrow">${escapeHtml(project.date || "Case study")}</p>
           <h1>${escapeHtml(project.title)}</h1>
-          <p>${escapeHtml(project.summary)}</p>
+          <p>${escapeHtml(project.overview || project.summary)}</p>
+          <p><strong>Categories</strong> · ${(project.tags || []).map(escapeHtml).join(" · ")}</p>
+          <p><strong>Tools</strong> · ${(project.tools || []).map(escapeHtml).join(" · ")}</p>
         </header>
         <div class="project-reading-body">${projectDetails(project)}</div>
       `;
